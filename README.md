@@ -2,6 +2,8 @@
 
 O jogo lê o arquivo [`avisos.json`](avisos.json) e mostra os avisos no botão "i" do menu. Mudou o arquivo, mudou no jogo, sem precisar de versão nova.
 
+O endereço que o jogo lê é <https://bloopystudio.github.io/the-last-fold-2-news/avisos.json>. Depois de postar, abra esse endereço para ver se a mudança já chegou.
+
 ## Postar um aviso
 
 1. Abra [`avisos.json`](avisos.json) e toque no lápis (Edit this file).
