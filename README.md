@@ -35,6 +35,30 @@ O jogo lê o arquivo [`avisos.json`](avisos.json) e mostra os avisos no botão "
 | `data` | Ano-mês-dia. O aviso some 7 dias depois dessa data. |
 | `dias` | Troca os 7 dias por outro número. |
 | `fixa` | `true`: o aviso não some sozinho. |
+| `ate` | O último dia em que aparece, para evento ou promoção. Vale no lugar de `data` e `dias`. |
+| `link` | Põe um botão no aviso, que abre esse endereço. Só vale `https://`. |
+| `botao`, `botao_en` | O que está escrito no botão, até 18 letras. Sem isso, "Abrir". |
+| `versao` | Aviso de versão nova. Veja abaixo. |
+
+## Avisar que saiu versão nova
+
+Poste assim que a versão já estiver na loja, trocando o `link` pela página do jogo:
+
+```json
+{
+  "icone": "novo",
+  "titulo": "Tem versão nova!",
+  "texto": "Conte aqui o que mudou.",
+  "titulo_en": "New version!",
+  "texto_en": "Say what changed here.",
+  "versao": "0.27",
+  "link": "https://play.google.com/store/apps/details?id=PACOTE-DO-JOGO"
+}
+```
+
+Só vê este aviso quem tem o jogo mais antigo que `versao`. Ele fica em primeiro, com o botão "Atualizar", e some quando a pessoa atualiza.
+
+## Regras
 
 O primeiro da lista fica em cima, e aparecem no máximo 8. Para tirar um aviso, apague o bloco dele. Lista vazia é `[]`.
 
